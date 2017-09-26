@@ -11,6 +11,6 @@ https://www.sourcetreeapp.com/
 ![](./images/sourcetree_1.png)
 
 * Paste repository URL and click "Clone" (Choose appropriate path on your PC)
-![](./images/sourcetree_２.png)
+![](./images/sourcetree_2.png)
 
 SourceTree will clone submodules as well. If you are cloning by command line git, you should init submodule and clone them as well.

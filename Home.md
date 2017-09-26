@@ -6,7 +6,9 @@ https://unity3d.com/
 https://www.sourcetreeapp.com/
 
 # Getting Started
-## Clone this repository with SourceTree
+## Clone the repository with SourceTree
+https://github.com/shinobushiva/Arisco-Starter
+
 * Click "+New Repository" then "Clone from URL"
 ![](./images/sourcetree_1.png)
 
